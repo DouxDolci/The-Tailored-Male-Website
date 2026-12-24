@@ -64,10 +64,10 @@
         </div>
 
         <!-- Content -->
-        <div class="px-6 pb-6 pt-6 space-y-3">
+        <div class="sm:px-6 pb-6 pt-6 space-y-3">
           {#each hours as schedule, i}
             <div
-              class={`flex justify-between items-center p-3 border-b border-neutral-800 last:border-0 transition-all duration-200 ${
+              class={`flex justify-between items-center gap-4 p-3 border-b border-neutral-800 last:border-0 transition-all duration-200 ${
                 i === todayIndex ? "bg-neutral-800/30 rounded-xl" : ""
               }`}
             >
@@ -77,7 +77,9 @@
                 {schedule.day}
               </span>
 
-              <div class="flex items-center gap-3">
+              <div
+                class="flex flex-col items-end gap-1 sm:flex-row sm:items-center sm:gap-3 whitespace-nowrap"
+              >
                 <span
                   class={i === todayIndex
                     ? "text-(--color-primary) font-semibold"

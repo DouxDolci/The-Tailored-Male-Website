@@ -6,7 +6,7 @@
     {
       icon: MapPin,
       title: "Location",
-      info: "1387 NY-25A, East Setauket",
+      info: "1387 NY-25A, Setauket- East Setauket, NY 11733",
       link: "https://maps.app.goo.gl/EkguQdBT7n23c3iM9",
     },
     {

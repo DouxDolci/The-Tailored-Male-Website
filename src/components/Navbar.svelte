@@ -59,7 +59,7 @@
           <div class="hidden lg:flex items-center gap-2">
             <Clock class="w-4 h-4" color="var(--color-primary)" />
             <span>
-              Mon Fri: 9:00 6:00 | Sat: 9:00 5:30 | Sun: 9:30 4:30
+              Mon-Fri: 9:00-6:00 | Sat: 9:00-5:30 | Sun: 9:30-4:30
             </span>
           </div>
         </div>

@@ -32,13 +32,13 @@
     </div>
 
     <div class="max-w-4xl mx-auto">
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 auto-rows-fr gap-6">
         {#each contactInfo as item}
           <Card>
             <a
               href={item.link}
               target="_blank"
-              class="block bg-neutral-900 border border-neutral-800 rounded-xl hover:border-(--color-primary) transition-all duration-300"
+              class="block h-full bg-neutral-900 border border-neutral-800 rounded-xl hover:border-(--color-primary) transition-all duration-300"
             >
               <div class="flex items-start gap-4 p-6">
                 <div

@@ -29,6 +29,17 @@
     return h + (m ? m / 60 : 0);
   }
 
+  // Helper: "9:00 - 18:00" → "9:00 AM - 6:00 PM"
+  function formatRange(range) {
+    return range
+      .split(" - ")
+      .map((time) => {
+        const [h, m] = time.split(":");
+        return `${h % 12 || 12}:${m} ${h < 12 ? "AM" : "PM"}`;
+      })
+      .join(" - ");
+  }
+
   // Check if a time range contains the current time
   function isOpen(timeRange, current) {
     const [open, close] = timeRange.split(" - ");
@@ -64,10 +75,10 @@
         </div>
 
         <!-- Content -->
-        <div class="px-6 pb-6 pt-6 space-y-3">
+        <div class="-mx-3 sm:mx-0 sm:px-6 pb-6 pt-6 space-y-3 text-sm sm:text-base">
           {#each hours as schedule, i}
             <div
-              class={`flex justify-between items-center p-3 border-b border-neutral-800 last:border-0 transition-all duration-200 ${
+              class={`flex justify-between items-center gap-4 p-3 border-b border-neutral-800 last:border-0 transition-all duration-200 ${
                 i === todayIndex ? "bg-neutral-800/30 rounded-xl" : ""
               }`}
             >
@@ -77,13 +88,15 @@
                 {schedule.day}
               </span>
 
-              <div class="flex items-center gap-3">
+              <div
+                class="flex flex-col items-end gap-1 sm:flex-row sm:items-center sm:gap-3 whitespace-nowrap"
+              >
                 <span
                   class={i === todayIndex
                     ? "text-(--color-primary) font-semibold"
                     : ""}
                 >
-                  {schedule.time}
+                  {formatRange(schedule.time)}
                 </span>
 
                 {#if i === todayIndex}

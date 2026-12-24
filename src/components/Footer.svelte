@@ -61,12 +61,11 @@
       <div>
         <h4 class=" mb-4">Services</h4>
         <ul class="space-y-2 text-neutral-400">
-          <li>Men's Haircut - $21</li>
-          <li>Senior's Cut - $18</li>
-          <li>Boy's Haircut - $19</li>
-          <li>Shampoo & Blow Dry - $21</li>
-          <li>Beard Trim - $7</li>
-          <li>Goatee - $5</li>
+          <li>Men's Haircut - $25</li>
+          <li>Senior's Cut - $22</li>
+          <li>Boy's Haircut - $22</li>
+          <li>Beard Trim - $12</li>
+          <li>Goatee - $9</li>
         </ul>
       </div>
     </div>

@@ -12,9 +12,9 @@
   <div class="relative z-10 flex flex-col items-center px-4 gap-4 mt-[100px]">
     <img alt="The project logo" src={logo} class="h-48 w-48" />
     <h1>
-      Great Cuts <span class="text-[--color-primary]"><br />For Men</span>
+      Great Haircuts <span><br />in East Setauket</span>
     </h1>
-    <p>Quality Haircuts at Affordable Prices</p>
+    <p class="text-lg md:text-xl">Serving the community for years</p>
     <div class="mt-8 flex gap-4 place-items-center">
       <a href="#services" class="button-primary mr-4" role="button">
         Our Services

@@ -18,7 +18,7 @@
   {/if}
 
   {#if $$slots.default}
-    <div class="px-6 last:pb-6">
+    <div class="grow px-6 last:pb-6">
       <slot />
     </div>
   {/if}
